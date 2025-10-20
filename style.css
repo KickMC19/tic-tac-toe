@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 40px;
+}
+
+.gamecontainer {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: grey;
+    border-radius: 12px;
+    padding: 20px;
+    width: 360px;
+}
+
+.Scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    padding: 10px 20px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.Scoreboard div {
+    text-align: center;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    font-size: 2em;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 2px solid black;
+    background-color: white;
+}
+
+.cell:hover {
+    background-color: rgb(237, 230, 230);
+}
+
+#game-status {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#reset-button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#reset-button:hover {
+    background-color: #45a049;
+}
+
+.restart-container {
+    margin: 20px;
+    text-align: center;
+}
+
+#restart-button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #f44336;
+    color: white;
+}
+
+#restart-button:hover {
+    background-color: #d32f2f;
+}
